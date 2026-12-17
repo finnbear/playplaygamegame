@@ -165,5 +165,17 @@
     ],
     "developer": "Stan Flint",
     "thumbnail": "voxorp_512x512.webp"
+  },
+  {
+    "name": "Tenpai.gg",
+    "domain": "tenpai.gg/puzzles#daily",
+    "description": "Play riichi mahjong online in your browser. Try a free daily discard puzzle drawn from a real match without an account. Our engine finds the solution and explains the discard.",
+    "categories": [
+      "3D",
+      "Strategy",
+      "Multiplayer"
+    ],
+    "developer": "Tenpai.gg",
+    "thumbnail": "tenpai_512x512.webp"
   }
 ]
